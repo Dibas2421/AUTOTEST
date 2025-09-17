@@ -1,0 +1,48 @@
+{
+    "credentials": {
+        "valid": {
+            "username": "abc123",
+            "password": "c!m69hGNQ5cnuVZ"
+        },
+        "invalid": {
+            "username": "invaliduser",
+            "password": "incorrectPassword"
+        }
+    },
+    "registration_fields": {
+        "username": {
+            "valid": ["abc"],
+            "invalid": ["","testuser"]
+        },
+        "password": {
+            "valid": ["abc"],
+            "invalid": ["","test1234"]
+        },
+        "confirm password": {
+            "valid": ["abc"],
+            "invalid": ["", "hggdgsa"]
+        }
+    },
+    "contact_form": {
+        "valid": {
+            "Name" : {
+                "First Name": "John",
+                "Last Name": "Doe"
+            },
+            "Email": "abc@gmail.com",
+            "Gender": "Male",
+            "Mobile Number": "9312345678",
+            "Date of Birth": "2 Aug 2000",
+            "Subjects":"Computer Science",
+            "Hobbies": "[Sports, Music]",
+            "Current Address": "abc",
+            "State": "NCR",
+            "City": "Delhi"
+        },
+        "invalid": {
+            "First Name": "",
+            "Last Name": "abc",
+            "UserName": "invalid-username"
+        }
+    }
+}
